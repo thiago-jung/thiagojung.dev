@@ -1,0 +1,269 @@
+{
+  "metadata": {
+    "home": {
+      "title": "Thiago Jung — Builder",
+      "description": "Resolvo problemas com a tecnologia que cada um pede. Dados, jogos, SaaS — do zero à produção.",
+      "ogTitle": "Thiago Jung — Builder",
+      "ogDescription": "Builder. Dados na LQQ, jogos como Forkant, SaaS. Faixa preta. Tecnologia é detalhe — resultado é tudo."
+    },
+    "manifesto": {
+      "title": "Manifesto",
+      "description": "A jornada de Física na UFRGS até construir produtos do zero. Disciplina de faixa preta aplicada à execução.",
+      "ogTitle": "Manifesto — Thiago Jung",
+      "ogDescription": "Disciplina é código. A filosofia por trás da engenharia."
+    },
+    "portfolio": {
+      "title": "Portfólio",
+      "description": "Projetos construídos do zero — dados, jogos, SaaS. A tecnologia muda, o problema resolve.",
+      "ogTitle": "Portfólio — Thiago Jung",
+      "ogDescription": "Cases reais: dados na LQQ, jogo multiplayer, SaaS para dojos, mobile game polido."
+    },
+    "card": {
+      "title": "Cartão Digital",
+      "description": "Cartão de visita digital de Thiago Jung. Builder.",
+      "ogTitle": "Cartão Digital — Thiago Jung",
+      "ogDescription": "Salve o contato de Thiago Jung diretamente no seu celular."
+    }
+  },
+  "nav": {
+    "home": "Início",
+    "manifesto": "Manifesto",
+    "portfolio": "Portfólio",
+    "card": "Cartão",
+    "a11y": {
+      "mainNavigation": "Navegação principal",
+      "mobileNavigation": "Navegação mobile",
+      "openMenu": "Abrir menu",
+      "closeMenu": "Fechar menu",
+      "home": "Início"
+    },
+    "locale": {
+      "switchTo": "English",
+      "current": "PT"
+    }
+  },
+  "hero": {
+    "badge": "GENERALISTA · EXECUTOR",
+    "headline": {
+      "line1": "Problemas viram produto.",
+      "line2": "Tecnologia é detalhe."
+    },
+    "subheadline": "Eu pego o problema, construo a solução e coloco no ar.",
+    "chips": {
+      "delivery": "ENTREGA RÁPIDA",
+      "product": "VISÃO DE PRODUTO",
+      "stack": "STACK AGNÓSTICA"
+    },
+    "cta": {
+      "primary": "Ver portfólio",
+      "secondary": "Cartão digital"
+    },
+    "panel": {
+      "ariaLabel": "Projetos em destaque",
+      "kicker": "PROJETOS EM DESTAQUE",
+      "metrics": {
+        "models": "MODELOS EM PROD",
+        "games": "JOGOS",
+        "years": "ANOS CODANDO"
+      }
+    },
+    "scrollHint": "Scroll"
+  },
+  "portfolio": {
+    "sectionLabel": "PORTFÓLIO",
+    "title": "Projetos que resolvem problemas reais",
+    "viewProject": "Ver projeto",
+    "viewAll": "Ver todos os projetos",
+    "techStack": "Stack",
+    "page": {
+      "back": "Voltar ao portfólio",
+      "about": "Sobre o projeto"
+    },
+    "projects": {
+      "lojas-quero-quero": {
+        "title": "Lojas Quero-Quero",
+        "category": "DATA SCIENCE",
+        "summary": "Modelos de Machine Learning e automação para decisões corporativas em uma das maiores redes varejistas do RS.",
+        "description": "Atuação como Data Scientist desenvolvendo pipelines de ML para previsão de demanda, análise de crédito e automação de processos de negócio. Stack Python com scikit-learn, pandas e integração com sistemas legados.",
+        "stack": ["Python", "scikit-learn", "pandas", "SQL", "Airflow"],
+        "metrics": {
+          "label1": "Modelos em produção",
+          "value1": "4+",
+          "label2": "Decisões automatizadas",
+          "value2": "10k+/mês"
+        }
+      },
+      "forkant": {
+        "title": "Forkant",
+        "category": "GAME DEV",
+        "summary": "Jogo mobile multiplayer com servidor customizado. Client Unity/C#, backend proprietário.",
+        "description": "Jogo mobile multiplayer construído do zero com engine Unity e servidor dedicado em C#. Arquitetura client-server otimizada para baixa latência, sistema de matchmaking e sincronização de estado em tempo real.",
+        "stack": ["Unity", "C#", ".NET", "WebSocket", "Protobuf"],
+        "metrics": {
+          "label1": "Latência média",
+          "value1": "<50ms",
+          "label2": "Jogadores simultâneos",
+          "value2": "100+"
+        }
+      },
+      "budomanager": {
+        "title": "BudoManager",
+        "category": "SAAS",
+        "summary": "SaaS de gestão para Dojos de artes marciais. Onde o desenvolvedor encontra o karateca.",
+        "description": "Sistema de gestão completo para dojos e academias de artes marciais. Controle de alunos, graduações, frequência, pagamentos e calendário de eventos. Produto que nasce da experiência real como faixa preta.",
+        "stack": ["Next.js", "TypeScript", "Supabase", "Prisma", "Stripe"],
+        "metrics": {
+          "label1": "Módulos",
+          "value1": "6",
+          "label2": "Status",
+          "value2": "Em desenvolvimento"
+        }
+      },
+      "vantix": {
+        "title": "VANTIX",
+        "category": "GAME DEV",
+        "summary": "Jogo mobile estilo 2048 com foco extremo em variações de UI/UX e animações.",
+        "description": "Jogo mobile que reimagina a mecânica de merge-tiles com foco obsessivo em microinterações, feedback tátil e polish visual. Cada animação de merge, slide e combo foi calibrada frame a frame.",
+        "stack": ["Unity", "C#", "DOTween", "Addressables"],
+        "metrics": {
+          "label1": "Variações de UI",
+          "value1": "12+",
+          "label2": "Animações custom",
+          "value2": "40+"
+        }
+      }
+    }
+  },
+  "proof": {
+    "sectionLabel": "NÚMEROS",
+    "title": "Métricas, não adjetivos",
+    "metrics": {
+      "mlModels": {
+        "value": "4",
+        "suffix": "+",
+        "label": "Modelos ML em produção"
+      },
+      "gameProjects": {
+        "value": "3",
+        "suffix": "",
+        "label": "Projetos de jogo"
+      },
+      "yearsCode": {
+        "value": "5",
+        "suffix": "+",
+        "label": "Anos de código"
+      },
+      "lighthouseScore": {
+        "value": "97",
+        "suffix": "",
+        "label": "Lighthouse deste site"
+      }
+    },
+    "stackTitle": "Stack que domino"
+  },
+  "manifesto": {
+    "sectionLabel": "MANIFESTO",
+    "teaserTitle": "Disciplina é código.",
+    "teaserText": "Da Física na UFRGS ao tatame do Karatê. Do tatame ao terminal. A mesma disciplina que forja um faixa preta forja software que funciona.",
+    "teaserCta": "Ler manifesto completo",
+    "page": {
+      "title": "Manifesto",
+      "subtitle": "A jornada por trás do código",
+      "intro": "Comecei na Física, onde aprendi que o universo não aceita aproximações preguiçosas. Migrei para a computação, onde descobri que software também não.",
+      "sections": {
+        "physics": {
+          "title": "Física → Dados",
+          "text": "Na UFRGS, a Física me ensinou a modelar sistemas complexos e a questionar toda suposição. Essa mentalidade virou minha maior ferramenta como Data Scientist: não existe modelo bom sobre premissa ruim."
+        },
+        "karate": {
+          "title": "Karatê → Disciplina",
+          "text": "Faixa preta 1º DAN. O dojo me ensinou que repetição deliberada transforma intenção em reflexo. No código, isso se traduz em fundamentos sólidos: tipos estritos, testes, revisão. Não existem atalhos."
+        },
+        "games": {
+          "title": "Jogos → Criatividade",
+          "text": "Desenvolver jogos é resolver problemas em tempo real, literalmente. Cada frame é um deadline. Essa urgência criativa me fez um engenheiro melhor — penso em performance antes de pensar em features."
+        },
+        "convergence": {
+          "title": "Convergência",
+          "text": "Data Science, Game Dev e Software Engineering não são carreiras paralelas. São ângulos de ataque para o mesmo objetivo: construir coisas que funcionam e que importam."
+        }
+      }
+    }
+  },
+  "cta": {
+    "sectionLabel": "CONTATO",
+    "title": "O próximo projeto pode ser nosso.",
+    "subtitle": "Sem spam. Respondo em 24h.",
+    "form": {
+      "name": "Nome",
+      "namePlaceholder": "Seu nome",
+      "email": "Email",
+      "emailPlaceholder": "seu@email.com",
+      "message": "Mensagem",
+      "messagePlaceholder": "Conte sobre seu projeto ou ideia...",
+      "submit": "Enviar mensagem",
+      "sending": "Enviando...",
+      "sent": "Enviado ✓",
+      "error": "Erro ao enviar. Tente novamente."
+    },
+    "validation": {
+      "nameRequired": "Nome é obrigatório",
+      "nameMin": "Nome precisa ter pelo menos 2 caracteres",
+      "emailRequired": "Email é obrigatório",
+      "emailInvalid": "Email inválido",
+      "messageRequired": "Mensagem é obrigatória",
+      "messageMin": "Mensagem precisa ter pelo menos 10 caracteres"
+    }
+  },
+  "card": {
+    "title": "Cartão Digital",
+    "subtitle": "Salve meu contato ou compartilhe",
+    "front": "Frente",
+    "back": "Verso",
+    "flip": "Virar cartão",
+    "actions": {
+      "saveContact": "Salvar contato",
+      "share": "Compartilhar",
+      "copyEmail": "Copiar email",
+      "copied": "Copiado!",
+      "print": "Imprimir",
+      "scanQR": "Escaneie o QR Code para acessar o portfólio",
+      "scanToAccess": "Escaneie para acessar",
+      "flipToFront": "Virar para frente",
+      "flipToBack": "Virar para o verso"
+    },
+    "data": {
+      "name": "Thiago Jung",
+      "role": "Data Scientist & Game Developer",
+      "tagline": "Dados viram decisões. Jogos viram experiências.",
+      "taglineFront": "Problemas viram produto. Tecnologia é detalhe.",
+      "email": "contato@thiagojung.dev",
+      "website": "thiagojung.dev",
+      "location": "Porto Alegre, RS"
+    }
+  },
+  "loading": {
+    "ariaLabel": "Carregando",
+    "text": "Carregando..."
+  },
+  "footer": {
+    "copyright": "Thiago Jung",
+    "builtWith": "Construído com Next.js, TypeScript e obsessão por detalhes.",
+    "links": {
+      "privacy": "Privacidade",
+      "terms": "Termos"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "headline": "Rota não encontrada.",
+    "description": "O caminho que você tentou não existe neste sistema.",
+    "cta": "Voltar ao início"
+  },
+  "error": {
+    "title": "Erro",
+    "headline": "Algo deu errado.",
+    "description": "Um erro inesperado ocorreu. Tente novamente.",
+    "cta": "Tentar novamente"
+  }
+}

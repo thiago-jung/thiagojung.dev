@@ -1,0 +1,269 @@
+{
+  "metadata": {
+    "home": {
+      "title": "Thiago Jung — Builder",
+      "description": "I solve problems with whatever technology they demand. Data, games, SaaS — from zero to production.",
+      "ogTitle": "Thiago Jung — Builder",
+      "ogDescription": "Builder. Data at LQQ, games like Forkant, SaaS. Black belt. Technology is a detail — results are everything."
+    },
+    "manifesto": {
+      "title": "Manifesto",
+      "description": "From Physics at UFRGS to building products from scratch. Black belt discipline applied to execution.",
+      "ogTitle": "Manifesto — Thiago Jung",
+      "ogDescription": "Discipline is code. The philosophy behind the engineering."
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "description": "Projects built from zero — data, games, SaaS. The technology changes, the problem gets solved.",
+      "ogTitle": "Portfolio — Thiago Jung",
+      "ogDescription": "Real cases: data at LQQ, multiplayer game, martial arts SaaS, polished mobile game."
+    },
+    "card": {
+      "title": "Digital Card",
+      "description": "Thiago Jung's digital business card. Builder.",
+      "ogTitle": "Digital Card — Thiago Jung",
+      "ogDescription": "Save Thiago Jung's contact directly to your phone."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "manifesto": "Manifesto",
+    "portfolio": "Portfolio",
+    "card": "Card",
+    "a11y": {
+      "mainNavigation": "Main navigation",
+      "mobileNavigation": "Mobile navigation",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "home": "Home"
+    },
+    "locale": {
+      "switchTo": "Português",
+      "current": "EN"
+    }
+  },
+  "hero": {
+    "badge": "GENERALIST · EXECUTOR",
+    "headline": {
+      "line1": "Problems become products.",
+      "line2": "Technology is a detail."
+    },
+    "subheadline": "I take the problem, build the solution, and ship it.",
+    "chips": {
+      "delivery": "FAST DELIVERY",
+      "product": "PRODUCT THINKING",
+      "stack": "STACK AGNOSTIC"
+    },
+    "cta": {
+      "primary": "View portfolio",
+      "secondary": "Digital card"
+    },
+    "panel": {
+      "ariaLabel": "Featured projects",
+      "kicker": "FEATURED WORK",
+      "metrics": {
+        "models": "MODELS IN PROD",
+        "games": "GAMES",
+        "years": "YEARS CODING"
+      }
+    },
+    "scrollHint": "Scroll"
+  },
+  "portfolio": {
+    "sectionLabel": "PORTFOLIO",
+    "title": "Projects that solve real problems",
+    "viewProject": "View project",
+    "viewAll": "View all projects",
+    "techStack": "Stack",
+    "page": {
+      "back": "Back to portfolio",
+      "about": "About the project"
+    },
+    "projects": {
+      "lojas-quero-quero": {
+        "title": "Lojas Quero-Quero",
+        "category": "DATA SCIENCE",
+        "summary": "Machine Learning models and automation for corporate decisions at one of southern Brazil's largest retail chains.",
+        "description": "Working as a Data Scientist building ML pipelines for demand forecasting, credit analysis, and business process automation. Python stack with scikit-learn, pandas, and legacy system integration.",
+        "stack": ["Python", "scikit-learn", "pandas", "SQL", "Airflow"],
+        "metrics": {
+          "label1": "Models in production",
+          "value1": "4+",
+          "label2": "Automated decisions",
+          "value2": "10k+/mo"
+        }
+      },
+      "forkant": {
+        "title": "Forkant",
+        "category": "GAME DEV",
+        "summary": "Mobile multiplayer game with a custom server. Unity/C# client, proprietary backend.",
+        "description": "Mobile multiplayer game built from scratch with Unity engine and a dedicated C# server. Client-server architecture optimized for low latency, matchmaking system, and real-time state synchronization.",
+        "stack": ["Unity", "C#", ".NET", "WebSocket", "Protobuf"],
+        "metrics": {
+          "label1": "Average latency",
+          "value1": "<50ms",
+          "label2": "Concurrent players",
+          "value2": "100+"
+        }
+      },
+      "budomanager": {
+        "title": "BudoManager",
+        "category": "SAAS",
+        "summary": "Management SaaS for martial arts dojos. Where the developer meets the karateka.",
+        "description": "Complete management system for dojos and martial arts academies. Student management, belt rankings, attendance, payments, and event calendars. A product born from real experience as a black belt.",
+        "stack": ["Next.js", "TypeScript", "Supabase", "Prisma", "Stripe"],
+        "metrics": {
+          "label1": "Modules",
+          "value1": "6",
+          "label2": "Status",
+          "value2": "In development"
+        }
+      },
+      "vantix": {
+        "title": "VANTIX",
+        "category": "GAME DEV",
+        "summary": "Mobile game in the style of 2048 with extreme focus on UI/UX variations and animations.",
+        "description": "A mobile game that reimagines merge-tile mechanics with obsessive focus on micro-interactions, tactile feedback, and visual polish. Every merge, slide, and combo animation was calibrated frame by frame.",
+        "stack": ["Unity", "C#", "DOTween", "Addressables"],
+        "metrics": {
+          "label1": "UI variations",
+          "value1": "12+",
+          "label2": "Custom animations",
+          "value2": "40+"
+        }
+      }
+    }
+  },
+  "proof": {
+    "sectionLabel": "NUMBERS",
+    "title": "Metrics, not adjectives",
+    "metrics": {
+      "mlModels": {
+        "value": "4",
+        "suffix": "+",
+        "label": "ML models in production"
+      },
+      "gameProjects": {
+        "value": "3",
+        "suffix": "",
+        "label": "Game projects"
+      },
+      "yearsCode": {
+        "value": "5",
+        "suffix": "+",
+        "label": "Years of code"
+      },
+      "lighthouseScore": {
+        "value": "97",
+        "suffix": "",
+        "label": "This site's Lighthouse"
+      }
+    },
+    "stackTitle": "Stack I command"
+  },
+  "manifesto": {
+    "sectionLabel": "MANIFESTO",
+    "teaserTitle": "Discipline is code.",
+    "teaserText": "From Physics at UFRGS to the karate tatami. From the tatami to the terminal. The same discipline that forges a black belt forges software that works.",
+    "teaserCta": "Read the full manifesto",
+    "page": {
+      "title": "Manifesto",
+      "subtitle": "The journey behind the code",
+      "intro": "I started in Physics, where I learned the universe doesn't tolerate lazy approximations. I moved to computing, where I found out software doesn't either.",
+      "sections": {
+        "physics": {
+          "title": "Physics → Data",
+          "text": "At UFRGS, Physics taught me to model complex systems and question every assumption. That mindset became my sharpest tool as a Data Scientist: no model is good if built on a bad premise."
+        },
+        "karate": {
+          "title": "Karate → Discipline",
+          "text": "1st DAN black belt. The dojo taught me that deliberate repetition turns intention into reflex. In code, that translates to solid fundamentals: strict types, tests, review. There are no shortcuts."
+        },
+        "games": {
+          "title": "Games → Creativity",
+          "text": "Building games means solving problems in real time — literally. Every frame is a deadline. That creative urgency made me a better engineer: I think about performance before features."
+        },
+        "convergence": {
+          "title": "Convergence",
+          "text": "Data Science, Game Dev, and Software Engineering aren't parallel careers. They're angles of attack toward the same goal: building things that work and that matter."
+        }
+      }
+    }
+  },
+  "cta": {
+    "sectionLabel": "CONTACT",
+    "title": "The next project could be ours.",
+    "subtitle": "No spam. I reply within 24h.",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project or idea...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "sent": "Sent ✓",
+      "error": "Failed to send. Try again."
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "nameMin": "Name must be at least 2 characters",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email",
+      "messageRequired": "Message is required",
+      "messageMin": "Message must be at least 10 characters"
+    }
+  },
+  "card": {
+    "title": "Digital Card",
+    "subtitle": "Save my contact or share it",
+    "front": "Front",
+    "back": "Back",
+    "flip": "Flip card",
+    "actions": {
+      "saveContact": "Save contact",
+      "share": "Share",
+      "copyEmail": "Copy email",
+      "copied": "Copied!",
+      "print": "Print",
+      "scanQR": "Scan the QR Code to access the portfolio",
+      "scanToAccess": "Scan to access",
+      "flipToFront": "Flip to front",
+      "flipToBack": "Flip to back"
+    },
+    "data": {
+      "name": "Thiago Jung",
+      "role": "Data Scientist & Game Developer",
+      "tagline": "Data becomes decisions. Games become experiences.",
+      "taglineFront": "Problems become products. Technology is a detail.",
+      "email": "contato@thiagojung.dev",
+      "website": "thiagojung.dev",
+      "location": "Porto Alegre, RS"
+    }
+  },
+  "loading": {
+    "ariaLabel": "Loading",
+    "text": "Loading..."
+  },
+  "footer": {
+    "copyright": "Thiago Jung",
+    "builtWith": "Built with Next.js, TypeScript, and an obsession for detail.",
+    "links": {
+      "privacy": "Privacy",
+      "terms": "Terms"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "headline": "Route not found.",
+    "description": "The path you tried doesn't exist in this system.",
+    "cta": "Back to home"
+  },
+  "error": {
+    "title": "Error",
+    "headline": "Something went wrong.",
+    "description": "An unexpected error occurred. Please try again.",
+    "cta": "Try again"
+  }
+}
